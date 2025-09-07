@@ -1,0 +1,90 @@
+# Предметы выдаются игрокам при входе на сервер
+
+# Доступные флаги:
+# - hide_enchants - скрыть зачарования
+# - hide_attributes - скрыть атрибуты
+# - hide_unbreakable - скрыть неразрушимость
+# - hide_destroys - скрыть что может сломать
+# - hide_placed_on - скрыть где можно поставить
+# - hide_additional_tooltip - скрыть дополнительную информацию
+# - hide_dye - скрыть краситель
+# - hide_armor_trim - скрыть отделку брони
+# - hide_stored_enchants - скрыть сохраненные зачарования
+# - hide_tooltip - скрыть всю информацию
+
+# Слоты инвентаря:
+# 0-8 - хотбар
+# 9-35 - основной инвентарь
+# 36-39 - броня
+# 40 - вторая рука
+
+items:
+  stats:
+    item: 'PAPER'
+    name: '<gradient:#00ffff:#0088ff>Статистика</gradient>'
+    lore:
+      - '<gray>Нажмите ПКМ чтобы открыть'
+      - '<gray>вашу статистику'
+    slot: 0
+    flags:
+      - hide_attributes
+      - hide_tooltip
+    right-click-command: stats
+
+  kits:
+    item: 'CHEST'
+    name: '<gradient:#ffaa00:#ff5500>Наборы</gradient>'
+    lore:
+      - '<gray>Нажмите ПКМ для выбора набора'
+      - '<gray>Нажмите ЛКМ для редактирования'
+    slot: 1
+    glow: true
+    flags:
+      - hide_attributes
+      - hide_enchants
+    right-click-command: kits
+    left-click-command: kit edit
+
+  leaderboard:
+    item: 'NETHER_STAR'
+    name: '<gradient:#ff00ff:#8800ff>Топ игроков</gradient>'
+    lore:
+      - '<gray>Посмотреть лучших игроков'
+      - ''
+      - '<yellow>Клик для открытия'
+    slot: 4
+    glow: true
+    flags:
+      - hide_attributes
+      - hide_enchants
+    right-click-command: leaderboards
+
+  spectate:
+    item: 'ENDER_EYE'
+    name: '<aqua>Режим наблюдения</aqua>'
+    lore:
+      - '<gray>Наблюдайте за другими игроками'
+    slot: 7
+    flags:
+      - hide_attributes
+    enchantments:
+      unbreaking: 1
+    flags:
+      - hide_enchants
+      - hide_attributes
+    right-click-command: spectate
+
+  settings:
+    item: 'COMPASS'
+    name: '<gold>Настройки</gold>'
+    lore:
+      - '<gray>Персональные настройки'
+      - ''
+      - '<green>▸ Звуки'
+      - '<green>▸ Частицы'
+      - '<green>▸ Сообщения'
+    slot: 8
+    custom-model-data: 1001
+    flags:
+      - hide_attributes
+    right-click-command: settings

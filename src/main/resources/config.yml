@@ -1,0 +1,26 @@
+database:
+  host: 'localhost'
+  port: '3306'
+  database: 'localhost'
+  user: 'root'
+  password: ''
+
+Streak-Threshold: 5
+StreakLoseThreshold: 5
+
+kits:
+  kits-delay: 5
+
+stack:
+ max-stack-size: 64
+ enabled-materials:
+  - POTION
+  - SPLASH_POTION
+  - LINGERING_POTION
+
+death:
+  disabled: false
+  disabledWorlds:
+    - "example_world"
+
+heal-on-kill: true

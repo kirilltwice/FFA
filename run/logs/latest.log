@@ -1,0 +1,9 @@
+[02:24:14] [ServerMain/INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.8+9-LTS; Amazon.com Inc. Corretto-21.0.8.9.1) on Windows 10 10.0 (amd64)
+[02:24:14] [ServerMain/INFO]: [bootstrap] Loading Paper 1.21.4-232-ver/1.21.4@12d8fe0 (2025-06-09T10:15:42Z) for Minecraft 1.21.4
+[02:24:14] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[02:24:15] [Paper Plugin Remapper Thread - 2/INFO]: [PluginRemapper] Remapping plugin 'C:\Users\kirilltwice\Desktop\TestPvP\FFA\build\libs\FFA-1.0-SNAPSHOT-all.jar'...
+[02:24:17] [Paper Plugin Remapper Thread - 2/INFO]: [PluginRemapper] Done remapping plugin 'C:\Users\kirilltwice\Desktop\TestPvP\FFA\build\libs\FFA-1.0-SNAPSHOT-all.jar' in 2590ms.
+[02:24:17] [ServerMain/INFO]: [PluginInitializerManager] Initialized 1 plugin
+[02:24:17] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (1):
+ - FFA (1.0-SNAPSHOT)
+[02:24:21] [ServerMain/INFO]: You need to agree to the EULA in order to run the server. Go to eula.txt for more info.
